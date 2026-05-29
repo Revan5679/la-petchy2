@@ -1,0 +1,197 @@
+La Petchy — Website Design Direction Brief
+Brand Positioning:
+La Petchy adalah premium playful intimacy lifestyle brand untuk young adult couples.
+inspriasi logo La Petchy, anjing dachshund, symbolis sebagai cute and warm relationshoip companion.
+Brand ini bukan terlihat seperti:
+1. adult toy store
+2. sensual brand yang vulgar
+Tetapi terasa seperti:
+soft romantic lifestyle companion brand
+Bisa disesuaikan dengan website referensi : https://getmaude.com/?srsltid=AfmBOoouBeSED90ett3P0RD16_TbwtzeOFs58kLPzrKK1CAxtDHE6Yp
+atau bisa pakai acuan website saya sebelumnya
+www.positivecrave.co.id
+Mood yang ingin dibangun:
+warm
+intimate
+safe
+playful
+aesthetic
+modern Korean-inspired
+emotional connection
+cute but mature
+Keyword utama:
+“Your Love Companion”
+Visual Direction, Overall Feel
+Website harus terasa:
+clean
+airy
+soft premium
+elegant
+emotionally warm
+feminine-neutral
+Inspirasi visual:
+Korean lifestyle brands
+premium café branding
+soft editorial ecommerce
+modern relationship wellness brand
+Jangan terlihat:
+dark sensual
+aggressive sexy
+childish cartoon
+terlalu “toy store”
+
+Art Direction, Design Style
+Gunakan:
+rounded corners
+soft shadows
+soft lighting
+blush gradient
+clean spacing
+minimal but emotional layout
+Visual tone:
+soft luxury
+emotional intimacy
+calm premium
+Mascot Usage
+Inspirasi logo La Petchy, anjing dachshund digunakan sebagai:
+emotional signature
+subtle companion element
+Bukan:
+hero utama
+karakter dominan
+Gunakan mascot:
+kecil di section tertentu
+hover illustration
+sticker accent
+footer/social area
+loading animation
+Icon companion
+Style mascot:
+elegant cute
+mature playful
+Korean premium mascot aesthetic
+Typography Direction
+Heading Font
+Elegant serif modern:
+soft luxury feeling
+romantic
+feminine-neutral
+Style:
+high contrast serif
+elegant curves
+editorial feeling
+Secondary Font
+Clean rounded sans serif:
+modern
+readable
+warm
+not overly geometric
+Color Moodboard:
+Primary Palette
+Soft Blush Pink
+
+Warm Nude Cream
+Dusty Rose
+Warm Cocoa Brown
+Soft Peach Beige
+Secondary Accent Colors
+Muted Rose
+Warm Sand
+Soft Ivory
+Pale Terracotta
+Background Direction
+Gunakan:
+soft gradient blush
+warm ivory background
+subtle texture
+soft shadow lighting
+Avoid:
+pure white clinical background
+black luxury aesthetic
+overly saturated pink
+UI Design Direction
+Buttons
+Rounded soft pill buttons
+Primary button:
+blush pink
+soft hover animation
+elegant minimal
+Text:
+clean uppercase
+slightly spaced typography
+Website Structure Suggestion
+HERO SECTION
+Large emotional statement:
+“Your Love Companion”
+Sub: “For sweet moments together”
+Soft emotional copy: “Celebrate intimacy, connection, and playful moments together.”
+CTA:
+Explore Collection
+Discover Together
+Visual:
+soft premium product staging
+arch background
+soft flowers / fabric
+clean composition
+Homepage Feeling
+The homepage should feel like:
+entering a soft premium relationship lifestyle boutique
+NOT:
+entering a sex toy ecommerce website
+
+Product Page Direction
+Product pages should:
+prioritize aesthetics
+large clean product images
+soft educational tone
+emotional copywriting
+Avoid:
+explicit language
+overly technical layout
+crowded badges
+Icon Style
+Icons should be:
+line icons
+rounded
+minimal
+soft stroke
+Use icons for:
+discreet packaging
+waterproof
+app connected
+body-safe silicone
+couple friendly
+Animation Direction
+Subtle motion only:
+soft fade
+gentle hover
+floating movement
+smooth transitions
+Avoid:
+flashy animations
+gaming UI effects
+strong movement
+Photography Style
+Use:
+soft daylight
+blush tones
+fabric texture
+cozy minimal environment
+premium Korean studio style
+Avoid:
+explicit sensual photography
+dark moody bedroom aesthetic
+latex/fetish visual cues
+Emotional Brand Feeling
+Website harus membuat customer merasa:
+safe
+curious
+comfortable
+emotionally connected
+not judged
+aesthetically attracted
+
+Final emotional direction:
+“Cute premium relationship lifestyle brand with soft emotional intimacy.”
+
+
